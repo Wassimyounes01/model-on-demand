@@ -8,6 +8,18 @@
 
 **Python standard library** · **Loopback only** · **No background service to install**
 
+## Do you need a model running all day?
+
+A teacher has three separate lesson descriptions to summarize. Send them as a list. The server starts once, each description gets a fresh chat, and the three replies come back in the same order. The launcher then shuts down its server.
+
+- **End-of-day summaries** — Process a small stack of notes in one session, then free the computer for a different workload.
+- **Repeatable comparisons** — Try two versions of a prompt in separate chats so the first answer cannot influence the second.
+
+> [!TIP]
+> Run `python demand.py demo`. Look for `requests` equal to 2 and `stopped` equal to true in the result.
+
+The demo uses an echo server. Real answers require your own compatible server executable and model file.
+
 ## Try it without a model
 
 Use Python 3.10 or newer. Keep `demand.py` and `mock_server.py` together for the demo.
