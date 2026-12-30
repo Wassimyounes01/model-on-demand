@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="368" viewBox="0 0 1440 368" role="img" aria-labelledby="title desc">
+<title id="title">Model on Demand</title>
+<desc id="desc">Start a server for one batch.</desc>
+<defs>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#FFBE63" opacity=".26"/></pattern>
+<linearGradient id="bg" x2="1" y2=".7"><stop stop-color="#382711"/><stop offset="1" stop-color="#121720"/></linearGradient>
+</defs>
+<rect width="1440" height="368" rx="26" fill="url(#bg)"/>
+<rect x="964" y="0" width="476" height="368" fill="url(#grid)"/>
+<g fill="#FFBE63" font-family="Arial,Helvetica,sans-serif">
+<path d="M73 62h11v24H73zm19-12h11v36H92zm19 5h11v31h-11z"/>
+<text x="140" y="81" font-size="24" letter-spacing="4" font-weight="700">INFERENCE</text>
+<text x="68" y="208" font-size="91" fill="#fffbee" letter-spacing="-3" font-weight="700">Model on Demand</text>
+<text x="74" y="289" font-size="42" letter-spacing="-.6">Start a server for one batch.</text>
+</g>
+<g transform="translate(1207 184) rotate(-9)">
+<rect x="-126" y="-109" width="260" height="252" rx="50" fill="#11151f" stroke="#FFBE63" stroke-width="4"/>
+<rect x="-118" y="-135" width="260" height="252" rx="50" fill="#FFBE63"/>
+<g transform="translate(-68 -90)" fill="none" stroke="#382711" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M49 36a56 56 0 1 0 62 0M80 18v62"/></g>
+</g></svg>
