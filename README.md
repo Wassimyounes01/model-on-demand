@@ -20,6 +20,18 @@ A teacher has three separate lesson descriptions to summarize. Send them as a li
 
 The demo uses an echo server. Real answers require your own compatible server executable and model file.
 
+## Run a caption job before starting a video export
+
+If you start a local model by hand, you have to wait until it is ready, submit work and remember to stop it. A failed request can leave the server running through the next job.
+
+**Worked example** — Queue two short caption requests based on descriptions of a fictional museum exhibit. First use the bundled demo to check the start and stop sequence. For a real run, supply your own local server and model. Check that the response reports two requests, two answers in the original order and `stopped` set to true. A reply cut short by a token limit should cause an error.
+
+**What you gain** — The next step in your workflow can wait for a clean shutdown and a complete batch before starting the export.
+
+**When to keep it simple** — For continuous chat, a persistent server avoids repeated startup time.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 ## Try it without a model
 
 Use Python 3.10 or newer. Keep `demand.py` and `mock_server.py` together for the demo.
